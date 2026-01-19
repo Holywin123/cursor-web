@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact page for an AI portfolio website." />
+    <title>AI Portfolio | Contact</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html" aria-label="Go to home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-title">
+            <strong>Holywin R George</strong>
+            <span>Integrated M.Tech (CSE) • AI</span>
+          </span>
+        </a>
+
+        <nav class="nav" data-nav aria-label="Primary">
+          <a href="index.html" data-nav-link>Home</a>
+          <a href="resume.html" data-nav-link>Resume</a>
+          <a href="projects.html" data-nav-link>Projects</a>
+          <a href="contact.html" data-nav-link>Contact</a>
+        </nav>
+
+        <div class="cta-row">
+          <a class="btn small ghost" href="projects.html">Projects</a>
+          <a class="btn small primary" href="resume.html">Resume</a>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>
+          <span class="icon" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <div class="container">
+        <div class="page-title">
+          <div>
+            <h1>Contact</h1>
+            <p>Say hi or share an opportunity in a few lines.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn primary" href="mailto:your.email@example.com">Email</a>
+          </div>
+        </div>
+
+        <section class="contact">
+          <div class="card pad">
+            <div class="section-head">
+              <h2>Send a message</h2>
+              <p>All fields are optional.</p>
+            </div>
+
+            <form class="form" data-contact-form>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell me what you’d like to build together…"></textarea>
+              </div>
+
+              <div class="hero-actions">
+                <button class="btn primary" type="submit">Send message</button>
+                <button class="btn" type="reset">Reset</button>
+              </div>
+
+              <div class="toast" data-toast role="status" aria-live="polite"></div>
+            </form>
+
+            <div class="section-head" style="margin-top: 20px;">
+              <h2>Direct links</h2>
+              <p>Prefer email or profiles.</p>
+            </div>
+            <p>
+              Email: <a href="mailto:your.email@example.com">go2holywin@gmail.com</a><br />
+              LinkedIn: <a href="#" aria-label="LinkedIn profile (edit link)">linkedin.com/in/holywin-george</a><br />
+              GitHub: <a href="#" aria-label="GitHub profile (edit link)">github.com/holywin123</a>
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© <span data-year></span> Holywin R George</div>
+        <div>
+          <a href="index.html">Home</a> · <a href="resume.html">Resume</a> · <a href="projects.html">Projects</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+
